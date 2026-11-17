@@ -1,0 +1,54 @@
+3b1b/manim	96608	7936	MIT	Python	2026-09-09	0
+airbnb/lottie-web	32481	2978	MIT	JavaScript	2024-11-19	0
+Anil-matcha/AI-Youtube-Shorts-Generator	6172	1126	MIT	Python	2026-11-12	0
+asciinema/asciinema	17975	1047	GPL-3.0	Rust	2026-11-05	0
+CapSoftware/Cap	25150	2370	NOASSERTION	Rust	2026-11-17	0
+CasparCG/Server	1109	330	GPL-3.0	C++	2026-11-11	0
+datarhei/restreamer	5239	568	Apache-2.0	HTML	2026-05-22	0
+FFmpeg/FFmpeg	67429	14650	NOASSERTION	C	2026-11-17	0
+ffmpegwasm/ffmpeg.wasm	17964	1126	MIT	C	2025-09-17	0
+fluent-ffmpeg/node-fluent-ffmpeg	8227	934	MIT	JavaScript	2025-05-22	1
+ggml-org/whisper.cpp	55260	6314	MIT	C++	2026-11-16	0
+gl-transitions/gl-transitions	2256	332	NOASSERTION	Glsl	2026-11-17	0
+gpac/gpac	3328	613	LGPL-2.1	C	2026-11-16	0
+gyoridavid/short-video-maker	1505	452	MIT	TypeScript	2025-06-21	0
+handbrake/HandBrake	25028	1754	NOASSERTION	C	2026-11-16	0
+harry0703/MoneyPrinterTurbo	144095	23105	MIT	Python	2026-11-16	0
+Huanshere/VideoLingo	19289	2130	Apache-2.0	Python	2026-11-13	0
+jeertmans/manim-slides	994	123	MIT	Python	2026-09-17	0
+jianchang512/pyvideotrans	19766	2461	GPL-3.0	Python	2026-11-16	0
+kkroening/ffmpeg-python	11020	950	Apache-2.0	Python	2022-07-11	0
+krillinai/OpenCreator	14396	1612	Apache-2.0	TypeScript	2026-11-17	0
+linyqh/NarratoAI	11851	1623	MIT	Python	2026-10-24	0
+LottieFiles/lottie-player	1658	184	MIT	TypeScript	2026-04-08	1
+m-bain/whisperX	25392	2567	BSD-2-Clause	Python	2026-11-12	0
+MaartenBaert/ssr	2904	320	GPL-3.0	C++	2026-08-14	0
+ManimCommunity/manim	42625	3354	MIT	Python	2026-11-13	0
+mean00/avidemux2	991	159	NOASSERTION	C	2026-11-03	0
+midrender/revideo	4218	221	MIT	TypeScript	2026-07-15	0
+mifi/editly	5620	392	MIT	TypeScript	2025-02-20	0
+mifi/lossless-cut	46115	2334	GPL-2.0	TypeScript	2026-11-03	0
+mli/autocut	7844	830	Apache-2.0	Python	2024-10-05	0
+mltframework/mlt	1880	403	LGPL-2.1	C	2026-11-07	0
+motion-canvas/motion-canvas	19994	917	MIT	TypeScript	2026-07-02	0
+obsproject/obs-studio	79634	11276	GPL-2.0	C	2026-11-17	0
+openai/whisper	112884	13677	MIT	Python	2026-08-31	0
+OpenCut-app/OpenCut	98727	9883	MIT	TypeScript	2026-09-24	0
+owncast/owncast	11671	1204	MIT	Go	2026-11-15	0
+pitivi/pitivi	240	35	NOASSERTION	Python	2026-10-08	0
+PyAV-Org/PyAV	3336	471	BSD-3-Clause	Python	2026-11-16	0
+RayVentura/ShortGPT	8176	1183	MIT	Python	2025-02-10	0
+remotion-dev/github-unwrapped	1329	136	not specified	TypeScript	2026-04-06	0
+remotion-dev/remotion	73772	6219	NOASSERTION	TypeScript	2026-11-17	0
+remotion-dev/template-audiogram	279	50	not specified	TypeScript	2026-11-16	0
+remotion-dev/template-helloworld	76	54	not specified	TypeScript	2026-11-02	0
+remotion-dev/template-tiktok	308	72	not specified	TypeScript	2026-11-09	0
+rive-app/rive-runtime	1264	134	MIT	C++	2026-11-17	0
+SeaDve/Kooha	3565	103	GPL-3.0	Rust	2026-11-06	0
+ShareX/ShareX	41093	4087	GPL-3.0	C#	2026-11-17	0
+smacke/ffsubsync	7949	328	MIT	Python	2026-07-24	0
+SubtitleEdit/subtitleedit	15028	1381	MIT	C#	2026-11-17	0
+SYSTRAN/faster-whisper	26816	2252	MIT	Python	2026-11-12	0
+theatre-js/theatre	13030	511	Apache-2.0	TypeScript	2024-04-11	0
+WyattBlue/auto-editor	5954	742	Unlicense	Nim	2026-11-16	0
+zulko/moviepy	15156	2166	MIT	Python	2026-08-26	0
